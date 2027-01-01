@@ -73,18 +73,16 @@ const projects = [
   {
     title: "Prudex",
     summary:
-      "Prudex lets founders in India stress-test a business idea before spending time and money on it. You describe the product, buyer, problem, price and sales channel, and it builds an interactive board showing what must be true, what helps you and what could go wrong.",
+      "Prudex helps Indian founders validate business ideas before investing time and money. Describe a product, customer, pricing, and sales strategy, and it creates an interactive board showing assumptions, opportunities, and risks.",
     featuresTitle: "Core features",
     features: [
-      "50 simulated buyers with distinct segments and personalities, a sentiment breakdown and one-to-one chat to question their objections.",
-      "Competitor analysis covering the alternatives buyers use today, how crowded the market is and whether the business can last.",
-      "Founder playbook with the risks to fix first, numbers to track and step-by-step actions.",
-      "Market Oracle for questions across the whole board, plus slide export.",
+      "Simulated buyers with segments, personalities, and objections",
+      "Competitor and market analysis",
+      "Founder playbook with risks, metrics, and actions",
+      "Market Oracle with slide export",
     ],
-    highlight: {
-      label: "Why it's powerful:",
-      text: "it goes beyond a chatbot's opinion. Market scores are calculated by fixed rules and checked against a corpus of real companies from Y Combinator and Wikidata, and vague ideas are turned back for more detail.",
-    },
+    closing:
+      "Instead of giving generic AI opinions, Prudex scores ideas using rule-based analysis backed by startup data from YC and Wikidata.",
     tools: ["Next.js", "FastAPI"],
     href: "https://github.com/Namaha-51/pulsegraph-web",
     image: prudexDesktop,
@@ -96,30 +94,24 @@ const projects = [
   {
     title: "Check it",
     summary:
-      "Check it is a Chrome extension that fact-checks what you're watching or reading. Play a video, snip part of the screen, paste a link or type a claim, and it shows how true it is, how confident it is and which sources back or dispute it. For political content, it also shows the left-right leaning. Under the hood: speech-to-text, OCR, claim extraction, same-story filtering, framing checks, professional fact-check verdicts, a history dashboard, incognito mode and a custom web scraper for news publishers (in progress).",
-    sections: [
-      {
-        title: "The problem it solves",
-        text: "False and slanted claims spread through reels, screenshots and headlines faster than anyone can verify them. Checking one by hand means leaving the page, searching several outlets and guessing which to trust.",
-      },
-      {
-        title: "Why it's unique",
-        text: "It goes beyond a chatbot's opinion. It compares each claim with published news, a dedicated model judges whether each source supports or disputes it, and the truth score is calculated by fixed rules in code. When there isn't enough evidence, it says so.",
-      },
-    ],
+      "Check it is a Chrome extension that fact-checks anything you watch or read. Upload a clip, snip a screen, paste a link, or type a claim to get a truth score, confidence level, and supporting or opposing sources. Political claims also get a left-right leaning analysis.",
+    details:
+      "Built with speech-to-text, OCR, claim extraction, source verification, framing analysis, and a custom news scraper.",
     featuresTitle: "Core features",
     features: [
-      "Four ways to check: tab audio, screen snip, article link and typed text.",
-      "Truth score, confidence score and source list for every check.",
-      "Left-right political meter, shown only for political content.",
-      "Source summaries, with each fact verified against a quote.",
+      "Audio, screenshot, article, and text based fact checks",
+      "Truth score with confidence and source evidence",
+      "Political bias analysis",
+      "Source summaries with verified quotes",
+      "History dashboard and incognito mode",
     ],
     tools: [
       "React",
       "Chrome Extension (Manifest V3)",
       "FastAPI",
-      "PyTorch and Hugging Face (DeBERTa, MiniLM, Longformer)",
-      "Groq (LLM and Whisper)",
+      "PyTorch",
+      "Hugging Face",
+      "Groq",
       "Neon Postgres",
     ],
     href: "https://github.com/shamikspeare/Check-it",

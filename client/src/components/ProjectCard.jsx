@@ -3,7 +3,7 @@ import PushpinIcon from "./PushpinIcon";
 
 const ProjectCard = ({ project }) => {
   const {
-    title, summary, sections = [], featuresTitle, features, highlight, contribution, tools, href,
+    title, summary, details, featuresTitle, features, closing, contribution, tools, href,
     image, mobileImage, imageAlt, wide, featured, theme,
   } = project;
 
@@ -25,12 +25,7 @@ const ProjectCard = ({ project }) => {
       <div className="project-card-body">
         <h2>{title}</h2>
         <p>{summary}</p>
-        {sections.map((section) => (
-          <div key={section.title}>
-            <h3>{section.title}</h3>
-            <p>{section.text}</p>
-          </div>
-        ))}
+        {details && <p>{details}</p>}
         {features && (
           <>
             <h3>{featuresTitle}</h3>
@@ -39,11 +34,7 @@ const ProjectCard = ({ project }) => {
             </ul>
           </>
         )}
-        {highlight && (
-          <p>
-            <strong>{highlight.label}</strong> {highlight.text}
-          </p>
-        )}
+        {closing && <p>{closing}</p>}
         {contribution && (
           <p className="project-contribution">
             <strong>My part:</strong> {contribution}
