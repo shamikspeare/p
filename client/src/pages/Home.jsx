@@ -5,6 +5,7 @@ import linkedinLogo from "../assets/linkedin.svg";
 import profilePhoto from "../assets/profile.webp";
 import prudexDesktop from "../assets/prudex-desktop.jpg";
 import checkItBanner from "../assets/checkit.webp";
+import spendItRightBanner from "../assets/spend-it-right.webp";
 import flashProject from "../assets/flashproject.webp";
 import flashProjectMobile from "../assets/flashproject-mobile.webp";
 import ProjectCard from "../components/ProjectCard";
@@ -127,6 +128,18 @@ const projects = [
       "Check it before you believe it: a scale weighing an article against what sources say, with the claim rated 12% true",
     wide: true,
     theme: "pink",
+  },
+  {
+    title: "Spend It Right",
+    summary:
+      "Spend It Right is an AI-powered co-pilot for planning YouTube creator marketing campaigns in India. Users describe their product launch and budget, and the platform recommends the optimal creators, estimated payouts, and expected campaign reach. At its core is a custom LightGBM-based machine learning model that I designed and trained to forecast creator performance, estimate pricing, and optimize creator selection under a fixed budget. Users can iteratively adjust campaign constraints and instantly generate a new optimized plan.",
+    tools: ["Next.js", "FastAPI", "Python", "LightGBM", "TabICL", "Chronos-3", "Groq"],
+    href: "https://github.com/shamikspeare/Spend-it-Right",
+    image: spendItRightBanner,
+    imageAlt:
+      "Spend it right: a bill for a sunscreen launch listing YouTube creators with their expected views and prices, within a budget of 10 lakh rupees",
+    wide: true,
+    theme: "aqua",
   },
   {
     title: "RTOS-based flash storage controller",
