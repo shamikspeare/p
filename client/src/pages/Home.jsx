@@ -175,10 +175,11 @@ const Home = () => (
     <main className="frame" id="top">
       <section className="hero">
         <img src={profilePhoto} alt="Shamik Goswami" width="96" height="96" />
-        <h1>Shamik Goswami builds firmware and the software around it.</h1>
+        <h1>Shamik Goswami ships software, from web apps to bare metal.</h1>
         <p>
-          I write STM32 drivers in C and full-stack products in Next.js and FastAPI. I&apos;m
-          studying Electrical and Electronics Engineering at IEM Kolkata, class of 2028.
+          Software developer moving into robotics. I build full-stack products in Next.js and
+          FastAPI, write firmware drivers in C, and like the low-level parts of a system that
+          can&apos;t fail. I move fast and finish things. EEE at IEM Kolkata, class of 2028.
         </p>
         <div className="actions">
           <a className="pill" href="#resume">Get my resume</a>
